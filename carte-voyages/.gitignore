@@ -1,0 +1,6 @@
+node_modules/
+sortie/
+# L'historique Google Maps est privé : jamais dans Git
+prive/
+Timeline*.json
+location-history*.json

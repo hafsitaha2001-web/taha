@@ -1,0 +1,21 @@
+{
+  "name": "carte-voyages",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reel 9:16 : bilan de voyages sur un globe animé",
+  "scripts": {
+    "render": "node render.mjs",
+    "stills": "node render.mjs --stills"
+  },
+  "dependencies": {
+    "@fontsource/alexandria": "^6.0.0",
+    "@fontsource/lalezar": "^6.0.0",
+    "all-the-cities": "^3.1.0",
+    "d3-geo": "^3.1.2",
+    "d3-geo-projection": "^4.0.1",
+    "esbuild": "^0.28.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
